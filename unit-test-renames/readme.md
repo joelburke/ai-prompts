@@ -36,7 +36,3 @@ Both prompts share the same naming rules. They differ only in scope. Prompt 2 al
 ## How they were validated
 
 Both prompts were refined over three rounds against a scratch copy of five test files (three unit, two integration). Each round fixed an issue found in review: overly long names, vague outcomes, and a pair of duplicate-body tests that were named for their intended rather than actual behavior. Scope 2 was dry-run on a simulated one-method change. They have not been run against the full project, and no build was available during testing, so always compile and run the tests afterward.
-
-## Known finding
-
-`UnloadingScannerNodeListenerGoodCaseTest.testGetUnloadingLaneBeacon1` has the same body as `...Beacon2` and uses `UNLOADING_LANE_2`, so it likely never exercises lane 1. The prompt flags this and leaves both names unchanged.
